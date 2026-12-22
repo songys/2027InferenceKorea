@@ -1,0 +1,634 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-page: #ffffff;
+    --bg-subtle: #f5f5f7;
+    --ink-primary: #1d1d1f;
+    --ink-secondary: #6e6e73;
+    --ink-tertiary: #86868b;
+    --line: #d2d2d7;
+    --line-soft: #e8e8ed;
+    --sky-link: #0066cc;
+    --sky-hover: #004ea2;
+}
+
+html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: 'Apple SD Gothic Neo', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Noto Sans KR', sans-serif;
+    line-height: 1.68;
+    color: var(--ink-primary);
+    background-color: var(--bg-page);
+    min-height: 100vh;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.reading-col {
+    max-width: 720px;
+}
+
+/* Global Navigation (Apple Newsroom style) */
+nav {
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--line-soft);
+}
+
+.nav-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.nav-brand {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ink-primary);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav ul a {
+    color: var(--ink-secondary);
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: color 0.18s ease;
+    white-space: nowrap;
+}
+
+nav ul a:hover {
+    color: var(--ink-primary);
+}
+
+nav ul a.active {
+    color: var(--ink-primary);
+    font-weight: 700;
+}
+
+/* Editorial Header (No gradient box, pure typography) */
+header {
+    padding: 72px 0 40px;
+    background: var(--bg-page);
+}
+
+header.subpage {
+    padding: 64px 0 36px;
+    border-bottom: 1px solid var(--line-soft);
+}
+
+.kicker {
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-secondary);
+    margin-bottom: 14px;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.14;
+    letter-spacing: -0.03em;
+    color: var(--ink-primary);
+    margin-bottom: 16px;
+}
+
+header.subpage h1 {
+    font-size: 2.5rem;
+}
+
+header .subtitle {
+    font-size: 1.35rem;
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: -0.015em;
+    color: var(--ink-secondary);
+    max-width: 680px;
+}
+
+header.subpage .subtitle {
+    font-size: 1.1rem;
+}
+
+.cta-group {
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 24px;
+    background: var(--sky-link);
+    color: #ffffff;
+    font-size: 0.96rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 999px;
+    transition: background-color 0.2s ease;
+}
+
+.cta-button:hover {
+    background: var(--sky-hover);
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--sky-link);
+    font-size: 0.96rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+.text-link::after {
+    content: "›";
+    font-size: 1.15em;
+    line-height: 1;
+}
+
+/* Hero Sky Poster (The visual centerpiece) */
+.poster-section {
+    padding: 8px 0 64px;
+}
+
+.poster-frame {
+    border-radius: 18px;
+    overflow: hidden;
+    background: var(--bg-subtle);
+    box-shadow: 0 20px 54px rgba(0, 0, 0, 0.08);
+}
+
+.poster-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.poster-caption {
+    margin-top: 14px;
+    font-size: 0.84rem;
+    color: var(--ink-tertiary);
+}
+
+/* Editorial Sections */
+.section-block {
+    padding: 56px 0;
+    border-top: 1px solid var(--line-soft);
+}
+
+.section-grid {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.section-label {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--ink-primary);
+    letter-spacing: -0.01em;
+    padding-top: 4px;
+}
+
+.intro-body p {
+    font-size: 1.08rem;
+    line-height: 1.82;
+    color: var(--ink-primary);
+    margin-bottom: 18px;
+    max-width: 660px;
+}
+
+.intro-body p:last-child {
+    margin-bottom: 0;
+}
+
+/* Specs-style Event Info List */
+.spec-list {
+    width: 100%;
+    border-top: 1px solid var(--line);
+}
+
+.spec-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 20px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line-soft);
+    align-items: baseline;
+}
+
+.spec-key {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--ink-secondary);
+}
+
+.spec-val {
+    font-size: 0.98rem;
+    color: var(--ink-primary);
+}
+
+.spec-val small {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.88rem;
+    color: var(--ink-secondary);
+}
+
+.spec-val a {
+    color: var(--sky-link);
+    text-decoration: none;
+}
+
+.spec-val a:hover {
+    text-decoration: underline;
+}
+
+/* Sponsors */
+.sponsor-inline {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.sponsor-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--ink-primary);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+}
+
+.sponsor-name:hover {
+    color: var(--sky-link);
+}
+
+/* Schedule (Apple Editorial Program List) */
+.schedule-group {
+    padding: 48px 0 16px;
+}
+
+.schedule-group:first-of-type {
+    padding-top: 40px;
+}
+
+.schedule-group-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-secondary);
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+}
+
+.session-row {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 32px;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--line-soft);
+    align-items: start;
+}
+
+.session-time {
+    font-size: 0.92rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-secondary);
+    padding-top: 4px;
+}
+
+.session-content {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.speaker-avatar {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%;
+    flex-shrink: 0;
+    background: var(--bg-subtle);
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
+.session-meta {
+    flex: 1;
+}
+
+.session-topic {
+    font-size: 1.22rem;
+    font-weight: 700;
+    line-height: 1.38;
+    letter-spacing: -0.02em;
+    color: var(--ink-primary);
+    margin-bottom: 8px;
+}
+
+.speaker-line {
+    font-size: 0.96rem;
+    color: var(--ink-primary);
+    font-weight: 600;
+}
+
+.speaker-role {
+    font-size: 0.9rem;
+    color: var(--ink-secondary);
+    margin-top: 2px;
+}
+
+.speaker-links {
+    margin-top: 10px;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.speaker-links a {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--sky-link);
+    text-decoration: none;
+}
+
+.speaker-links a:hover {
+    text-decoration: underline;
+}
+
+.speaker-links a::after {
+    content: " ›";
+}
+
+.break-row {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 32px;
+    padding: 16px 20px;
+    color: var(--ink-secondary);
+    background: var(--bg-subtle);
+    border-radius: 12px;
+    margin: 28px 0 8px;
+    align-items: center;
+}
+
+.break-row .session-time {
+    padding-top: 0;
+}
+
+.break-label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--ink-secondary);
+}
+
+.tbd {
+    color: var(--ink-tertiary);
+    font-weight: 600;
+}
+
+/* History (Apple Newsroom Archive List) */
+.archive-list {
+    padding: 24px 0 64px;
+}
+
+.archive-item {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 32px;
+    padding: 36px 0;
+    border-bottom: 1px solid var(--line-soft);
+    align-items: start;
+}
+
+.archive-date {
+    font-size: 0.88rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-secondary);
+    padding-top: 6px;
+}
+
+.archive-body h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+    color: var(--ink-primary);
+    margin-bottom: 8px;
+}
+
+.archive-meta {
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: var(--ink-secondary);
+    margin-bottom: 10px;
+}
+
+.archive-desc {
+    font-size: 0.98rem;
+    line-height: 1.75;
+    color: var(--ink-secondary);
+    max-width: 640px;
+}
+
+.archive-links {
+    margin-top: 14px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* FAQ (Apple Support Editorial List) */
+.faq-wrap {
+    padding: 20px 0 72px;
+}
+
+.faq-group {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 40px;
+    padding: 44px 0;
+    border-bottom: 1px solid var(--line-soft);
+    align-items: start;
+}
+
+.faq-group:last-child {
+    border-bottom: none;
+}
+
+.faq-group-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--ink-primary);
+    padding-top: 4px;
+}
+
+.faq-item {
+    padding-bottom: 28px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--line-soft);
+}
+
+.faq-item:last-child {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+.faq-question {
+    font-size: 1.12rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--ink-primary);
+    margin-bottom: 10px;
+}
+
+.faq-answer {
+    font-size: 0.98rem;
+    line-height: 1.78;
+    color: var(--ink-secondary);
+    max-width: 640px;
+}
+
+.faq-answer strong {
+    color: var(--ink-primary);
+    font-weight: 600;
+}
+
+.faq-answer a {
+    color: var(--sky-link);
+    text-decoration: none;
+}
+
+.faq-answer a:hover {
+    text-decoration: underline;
+}
+
+/* Footer (Apple Newsroom quiet gray) */
+footer {
+    background: var(--bg-subtle);
+    border-top: 1px solid var(--line-soft);
+    color: var(--ink-secondary);
+    padding: 36px 0;
+    font-size: 0.85rem;
+}
+
+.footer-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+footer .hashtag {
+    color: var(--ink-tertiary);
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 760px) {
+    .nav-inner {
+        height: auto;
+        padding: 12px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    nav ul {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    header {
+        padding: 48px 0 32px;
+    }
+
+    header h1 {
+        font-size: 2.15rem;
+    }
+
+    header.subpage h1 {
+        font-size: 1.95rem;
+    }
+
+    header .subtitle {
+        font-size: 1.1rem;
+    }
+
+    .section-grid,
+    .session-row,
+    .break-row,
+    .archive-item,
+    .faq-group {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .break-row {
+        margin: 10px 0;
+    }
+
+    .spec-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .speaker-avatar {
+        width: 56px;
+        height: 56px;
+    }
+}

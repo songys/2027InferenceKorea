@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111927"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="78%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="22%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#30363d" stroke-width="1" stroke-opacity="0.32"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow1)"/>
+  <rect width="1200" height="675" fill="url(#glow2)"/>
+
+  <!-- Right Terminal Card -->
+  <g transform="translate(760, 128)" opacity="0.9">
+    <rect x="0" y="0" width="356" height="310" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <circle cx="24" cy="24" r="5" fill="#f78166"/>
+    <circle cx="42" cy="24" r="5" fill="#d29922"/>
+    <circle cx="60" cy="24" r="5" fill="#3fb950"/>
+    <line x1="0" y1="46" x2="356" y2="46" stroke="#30363d" stroke-width="1"/>
+
+    <text x="24" y="80" fill="#8b949e" font-family="Courier New, monospace" font-size="14">$ inference-korea --2027-01-23</text>
+    <text x="24" y="114" fill="#3fb950" font-family="Courier New, monospace" font-size="14">&gt; engine    mlxcel / cross-chip</text>
+    <text x="24" y="144" fill="#58a6ff" font-family="Courier New, monospace" font-size="14">&gt; kv_cache  CXL shared memory</text>
+    <text x="24" y="174" fill="#a371f7" font-family="Courier New, monospace" font-size="14">&gt; kernel    GPU -&gt; LLM serving</text>
+    <text x="24" y="204" fill="#f78166" font-family="Courier New, monospace" font-size="14">&gt; community open-source growth</text>
+
+    <rect x="24" y="236" width="308" height="44" rx="8" fill="#21262d" stroke="#30363d"/>
+    <text x="40" y="263" fill="#e6edf3" font-family="Courier New, monospace" font-size="14">SEATS: ~40  |  LABLUP 8F</text>
+  </g>
+
+  <!-- Left Content -->
+  <g transform="translate(84, 118)">
+    <rect x="0" y="0" width="256" height="36" rx="18" fill="rgba(63,185,80,0.14)" stroke="#3fb950" stroke-width="1"/>
+    <text x="128" y="23" text-anchor="middle" fill="#3fb950" font-family="Courier New, monospace" font-size="15" font-weight="700">INFERENCE KOREA MEETUP</text>
+
+    <text x="0" y="112" fill="url(#accent)" font-family="-apple-system, BlinkMacSystemFont, Noto Sans KR, sans-serif" font-size="62" font-weight="800">Inference Korea</text>
+    <text x="0" y="178" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Noto Sans KR, sans-serif" font-size="44" font-weight="700">인퍼런스와 오픈소스</text>
+    <text x="0" y="232" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Noto Sans KR, sans-serif" font-size="44" font-weight="700">커뮤니티의 성장</text>
+
+    <line x1="0" y1="274" x2="620" y2="274" stroke="#30363d" stroke-width="1.5"/>
+
+    <!-- Meta Row -->
+    <text x="0" y="324" fill="#58a6ff" font-family="Courier New, monospace" font-size="18" font-weight="700">DATE</text>
+    <text x="108" y="324" fill="#e6edf3" font-family="-apple-system, Noto Sans KR, sans-serif" font-size="21" font-weight="600">2027년 1월 23일 (토) 14:40 – 18:15</text>
+
+    <text x="0" y="366" fill="#58a6ff" font-family="Courier New, monospace" font-size="18" font-weight="700">VENUE</text>
+    <text x="108" y="366" fill="#e6edf3" font-family="-apple-system, Noto Sans KR, sans-serif" font-size="20" font-weight="600">래블업 주식회사 8층 (선릉로 577 · 선정릉역 4번 출구)</text>
+
+    <text x="0" y="408" fill="#58a6ff" font-family="Courier New, monospace" font-size="18" font-weight="700">SEATS</text>
+    <text x="108" y="408" fill="#8b949e" font-family="-apple-system, Noto Sans KR, sans-serif" font-size="19">모집 인원 약 40명  ·  장소 후원 래블업(Lablup)</text>
+
+    <text x="0" y="468" fill="#3fb950" font-family="Courier New, monospace" font-size="18">#인퍼런스코리아   #InferenceKorea</text>
+  </g>
+
+  <!-- Bottom Border Bar -->
+  <rect x="0" y="667" width="1200" height="8" fill="url(#accent)"/>
+</svg>

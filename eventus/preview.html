@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이벤터스 상세 소개 미리보기 - Inference Korea Meetup 2027</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            -webkit-font-smoothing: antialiased;
+        }
+        body {
+            background: #f5f5f7;
+            font-family: 'Apple SD Gothic Neo', -apple-system, BlinkMacSystemFont, 'Noto Sans KR', sans-serif;
+            color: #1d1d1f;
+            line-height: 1.7;
+            padding: 0 16px 72px;
+            word-break: keep-all;
+        }
+        .toolbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            margin: 0 -16px 28px;
+            padding: 12px 24px;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid #e8e8ed;
+        }
+        .toolbar-inner {
+            max-width: 820px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .toolbar-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #1d1d1f;
+        }
+        .toolbar-sub {
+            font-size: 12px;
+            color: #6e6e73;
+            margin-top: 2px;
+        }
+        .toolbar-actions {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .toolbar button {
+            border: none;
+            border-radius: 999px;
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.18s ease, background-color 0.18s ease;
+        }
+        .btn-primary {
+            background: #0066cc;
+            color: #ffffff;
+        }
+        .btn-primary:hover {
+            background: #004ea2;
+        }
+        .btn-secondary {
+            background: #f5f5f7;
+            color: #1d1d1f;
+            border: 1px solid #d2d2d7 !important;
+        }
+        .btn-secondary:hover {
+            background: #e8e8ed;
+        }
+        .eventus-sheet {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 48px 44px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+        }
+        .poster-preview {
+            width: 100%;
+            border-radius: 12px;
+            margin: 0 0 8px;
+            display: block;
+        }
+        @media (max-width: 640px) {
+            .eventus-sheet {
+                padding: 28px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="toolbar">
+        <div class="toolbar-inner">
+            <div>
+                <div class="toolbar-title">이벤터스(Event-us) 상세 소개 미리보기</div>
+                <div id="status" class="toolbar-sub">아래 버튼으로 복사해 이벤터스 상세 소개 에디터에 붙여넣으세요.</div>
+            </div>
+            <div class="toolbar-actions">
+                <button class="btn-primary" onclick="copyRich()">서식 그대로 복사</button>
+                <button class="btn-secondary" onclick="copyHtml()">HTML 소스 복사</button>
+            </div>
+        </div>
+    </div>
+
+    <main class="eventus-sheet" id="eventus-content">
+        <div style="font-family: 'Apple SD Gothic Neo', -apple-system, BlinkMacSystemFont, 'Noto Sans KR', sans-serif; color: #1d1d1f; line-height: 1.75; word-break: keep-all;">
+
+          <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; color: #6e6e73; margin-bottom: 8px;">COMMUNITY MEETUP · 2027년 1월 23일</div>
+          <div style="font-size: 28px; font-weight: 700; letter-spacing: -0.025em; color: #1d1d1f; line-height: 1.25; margin-bottom: 6px;">Inference Korea Meetup</div>
+          <div style="font-size: 18px; font-weight: 500; color: #6e6e73; margin-bottom: 24px;">인퍼런스와 오픈소스 커뮤니티의 성장</div>
+
+          <div><img src="../images/poster.png" alt="Inference Korea Meetup 2027 하늘 포스터" class="poster-preview"></div>
+
+          <!-- 행사 소개 -->
+          <div style="border-top: 1px solid #e8e8ed; padding-top: 28px; margin-top: 28px; margin-bottom: 36px;">
+            <div style="font-size: 19px; font-weight: 700; color: #1d1d1f; letter-spacing: -0.015em; margin-bottom: 14px;">행사 소개</div>
+            <p style="margin: 0 0 14px 0; font-size: 15.5px; color: #1d1d1f; line-height: 1.8;">Inference Korea는 AI 모델의 추론(Inference) 최적화와 서빙, 하드웨어 활용에 관심 있는 엔지니어와 연구자들이 모이는 커뮤니티입니다.</p>
+            <p style="margin: 0; font-size: 15.5px; color: #1d1d1f; line-height: 1.8;">이번 밋업은 <b>"인퍼런스와 오픈소스 커뮤니티의 성장"</b>을 주제로 열립니다. 추론 엔진(mlxcel)과 AI 반도체, CXL 기반 KV 캐시 공유, GPU 커널부터 LLM 서빙까지 현업에서 직접 부딪히며 얻은 설계 경험과 최적화 이야기를 나눕니다. 추론 기술에 관심 있는 분들과 편하게 질문하고 교류하는 자리가 되길 바랍니다.</p>
+          </div>
+
+          <!-- 행사 정보 -->
+          <div style="border-top: 1px solid #e8e8ed; padding-top: 28px; margin-bottom: 36px;">
+            <div style="font-size: 19px; font-weight: 700; color: #1d1d1f; letter-spacing: -0.015em; margin-bottom: 14px;">행사 정보</div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 15px; border-top: 1px solid #d2d2d7;">
+              <tbody>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 13px 12px 13px 0; width: 112px; color: #6e6e73; font-weight: 600; vertical-align: top;">일시</td>
+                  <td style="padding: 13px 0; color: #1d1d1f;">2027년 1월 23일 (토) 15:00 ~ 18:15<br><span style="font-size: 13.5px; color: #6e6e73;">14:40 ~ 15:00 사전 입장 및 Inference Korea 디스코드 그룹 소개 진행</span></td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 13px 12px 13px 0; color: #6e6e73; font-weight: 600; vertical-align: top;">신청 기간</td>
+                  <td style="padding: 13px 0; color: #1d1d1f;">2026년 12월 23일 (수) ~ 2027년 1월 10일 (일)</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 13px 12px 13px 0; color: #6e6e73; font-weight: 600; vertical-align: top;">모집 인원</td>
+                  <td style="padding: 13px 0; color: #1d1d1f;">약 40명</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 13px 12px 13px 0; color: #6e6e73; font-weight: 600; vertical-align: top;">장소</td>
+                  <td style="padding: 13px 0; color: #1d1d1f;">래블업 주식회사 8층<br><span style="font-size: 13.5px; color: #6e6e73;">서울특별시 강남구 선릉로 577 (선정릉역 4번 출구 근처) · <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%84%A0%EB%A6%89%EB%A1%9C%20577" target="_blank" style="color: #0066cc; text-decoration: none;">네이버 지도 보기 ›</a></span></td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 13px 12px 13px 0; color: #6e6e73; font-weight: 600; vertical-align: top;">행사 페이지</td>
+                  <td style="padding: 13px 0;"><a href="https://songys.github.io/2027InferenceKorea/" target="_blank" style="color: #0066cc; text-decoration: none;">GitHub 행사 안내 페이지 ›</a></td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 13px 12px 13px 0; color: #6e6e73; font-weight: 600; vertical-align: top;">커뮤니티</td>
+                  <td style="padding: 13px 0;"><a href="https://discord.gg/Hmn392P7Ks" target="_blank" style="color: #0066cc; text-decoration: none;">Inference Korea Discord 참여하기 ›</a></td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 13px 12px 13px 0; color: #6e6e73; font-weight: 600; vertical-align: top;">공식 해시태그</td>
+                  <td style="padding: 13px 0; color: #1d1d1f;">#인퍼런스코리아 #InferenceKorea</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- 발표 프로그램 -->
+          <div style="border-top: 1px solid #e8e8ed; padding-top: 28px; margin-bottom: 36px;">
+            <div style="font-size: 19px; font-weight: 700; color: #1d1d1f; letter-spacing: -0.015em; margin-bottom: 14px;">발표 프로그램</div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 15px; border-top: 1px solid #d2d2d7;">
+              <thead>
+                <tr style="border-bottom: 1px solid #d2d2d7;">
+                  <th style="padding: 11px 10px 11px 0; text-align: left; width: 118px; font-size: 13px; font-weight: 600; color: #6e6e73;">시간</th>
+                  <th style="padding: 11px 12px; text-align: left; width: 185px; font-size: 13px; font-weight: 600; color: #6e6e73;">발표자 / 소속</th>
+                  <th style="padding: 11px 0 11px 12px; text-align: left; font-size: 13px; font-weight: 600; color: #6e6e73;">발표 주제</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 14px 10px 14px 0; vertical-align: top; color: #6e6e73; font-size: 14px;">14:40 – 15:00</td>
+                  <td style="padding: 14px 12px; vertical-align: top;"><b>송영숙</b><br><span style="font-size: 13px; color: #6e6e73;">Inference Korea 운영진</span></td>
+                  <td style="padding: 14px 0 14px 12px; vertical-align: top; color: #1d1d1f;">Inference Korea 디스코드 그룹 소개<br><a href="https://discord.gg/Hmn392P7Ks" target="_blank" style="font-size: 13.5px; color: #0066cc; text-decoration: none;">Discord 서버 참여하기 ›</a></td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 14px 10px 14px 0; vertical-align: top; color: #6e6e73; font-size: 14px;">15:00 – 15:30</td>
+                  <td style="padding: 14px 12px; vertical-align: top;"><b>신정규</b><br><span style="font-size: 13px; color: #6e6e73;">래블업 CEO</span></td>
+                  <td style="padding: 14px 0 14px 12px; vertical-align: top; font-weight: 600; color: #1d1d1f;">mlxcel: 모든 반도체를 위한 인퍼런스 엔진</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 14px 10px 14px 0; vertical-align: top; color: #6e6e73; font-size: 14px;">15:30 – 16:00</td>
+                  <td style="padding: 14px 12px; vertical-align: top;"><b>이진원</b><br><span style="font-size: 13px; color: #6e6e73;">하이퍼엑셀 CTO</span></td>
+                  <td style="padding: 14px 0 14px 12px; vertical-align: top; font-weight: 600; color: #1d1d1f;">Inference 시대의 AI 반도체</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 14px 10px 14px 0; vertical-align: top; color: #6e6e73; font-size: 14px;">16:00 – 16:30</td>
+                  <td style="padding: 14px 12px; vertical-align: top;"><b>김주현</b><br><span style="font-size: 13px; color: #6e6e73;">엑시나 CPO</span></td>
+                  <td style="padding: 14px 0 14px 12px; vertical-align: top; font-weight: 600; color: #1d1d1f;">KV 캐시 오프로딩, 그다음은? CXL 공유 메모리로 KV 캐시 나눠 쓰기</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed; background-color: #f5f5f7;">
+                  <td style="padding: 12px 10px 12px 8px; vertical-align: top; color: #6e6e73; font-size: 14px;">16:30 – 16:45</td>
+                  <td style="padding: 12px 12px; vertical-align: top; color: #86868b;">—</td>
+                  <td style="padding: 12px 0 12px 12px; vertical-align: top; color: #6e6e73;">쉬는 시간</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 14px 10px 14px 0; vertical-align: top; color: #6e6e73; font-size: 14px;">16:45 – 17:15</td>
+                  <td style="padding: 14px 12px; vertical-align: top;"><b>강지현</b><br><span style="font-size: 13px; color: #6e6e73;">래블업 소프트웨어 엔지니어</span></td>
+                  <td style="padding: 14px 0 14px 12px; vertical-align: top; font-weight: 600; color: #1d1d1f;">워크로드에 맞춘 mlxcel 최적화 삽질기</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 14px 10px 14px 0; vertical-align: top; color: #6e6e73; font-size: 14px;">17:15 – 17:45</td>
+                  <td style="padding: 14px 12px; vertical-align: top;"><b>박정환</b><br><span style="font-size: 13px; color: #6e6e73;">PyTorchKR</span></td>
+                  <td style="padding: 14px 0 14px 12px; vertical-align: top; font-weight: 600; color: #1d1d1f;">GPU 커널에서 LLM 서빙까지: 추론 최적화의 원리 살펴보기</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e8e8ed;">
+                  <td style="padding: 14px 10px 14px 0; vertical-align: top; color: #6e6e73; font-size: 14px;">17:45 – 18:15</td>
+                  <td style="padding: 14px 12px; vertical-align: top;"><b>조원익</b><br><span style="font-size: 13px; color: #6e6e73;">삼성전자 AI센터 책임연구원(Staff Engineer)</span></td>
+                  <td style="padding: 14px 0 14px 12px; vertical-align: top; font-weight: 600; color: #1d1d1f;">언어 모델은 정말 글자를 '보고 들을' 수 있을까? 어떻게? (가제)</td>
+                </tr>
+              </tbody>
+            </table>
+            <div style="margin-top: 12px; font-size: 13.5px; color: #6e6e73;">연사 소개 및 상세 일정은 <a href="https://songys.github.io/2027InferenceKorea/schedule.html" target="_blank" style="color: #0066cc; text-decoration: none;">GitHub 행사 페이지(발표 안내) ›</a>에서 확인하실 수 있습니다.</div>
+          </div>
+
+          <!-- 장소 후원 -->
+          <div style="border-top: 1px solid #e8e8ed; padding-top: 28px; margin-bottom: 36px;">
+            <div style="font-size: 19px; font-weight: 700; color: #1d1d1f; letter-spacing: -0.015em; margin-bottom: 10px;">장소 후원</div>
+            <div style="font-size: 16px; font-weight: 600;"><a href="https://www.lablup.com/" target="_blank" style="color: #1d1d1f; text-decoration: none;">래블업 주식회사 (Lablup)</a></div>
+          </div>
+
+          <!-- 자주하는 질문 -->
+          <div style="border-top: 1px solid #e8e8ed; padding-top: 28px;">
+            <div style="font-size: 19px; font-weight: 700; color: #1d1d1f; letter-spacing: -0.015em; margin-bottom: 18px;">자주하는 질문</div>
+
+            <div style="padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid #e8e8ed;">
+              <div style="font-size: 15.5px; font-weight: 700; color: #1d1d1f; margin-bottom: 6px;">현장 신청이 가능한가요?</div>
+              <div style="font-size: 14.5px; color: #6e6e73;">공간 수용 인원(약 40명) 관계로 참가 신청 마감 이후 추가 신청 또는 현장 신청은 받지 않고 있습니다. 다만 발표자가 허락한 발표 자료와 영상은 행사 후 공개될 예정입니다.</div>
+            </div>
+
+            <div style="padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid #e8e8ed;">
+              <div style="font-size: 15.5px; font-weight: 700; color: #1d1d1f; margin-bottom: 6px;">참가권 양도가 가능한가요?</div>
+              <div style="font-size: 14.5px; color: #6e6e73;">참가권 양도가 가능합니다. 기존 신청자의 이메일 주소와 성명을 알고 있으면 현장에서 양도 사실을 알리고 등록할 수 있습니다.</div>
+            </div>
+
+            <div style="padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid #e8e8ed;">
+              <div style="font-size: 15.5px; font-weight: 700; color: #1d1d1f; margin-bottom: 6px;">주차 지원이 되나요?</div>
+              <div style="font-size: 14.5px; color: #6e6e73;">주차 지원이 제공되지 않으므로 대중교통(수인분당선·9호선 선정릉역 4번 출구 근처) 이용을 권장합니다.</div>
+            </div>
+
+            <div style="padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid #e8e8ed;">
+              <div style="font-size: 15.5px; font-weight: 700; color: #1d1d1f; margin-bottom: 6px;">Wi-Fi가 제공되나요?</div>
+              <div style="font-size: 14.5px; color: #6e6e73;">Wi-Fi가 제공될 예정이지만 동시 접속자가 많을 경우 원활하지 않을 수 있습니다.</div>
+            </div>
+
+            <div>
+              <div style="font-size: 15.5px; font-weight: 700; color: #1d1d1f; margin-bottom: 6px;">행사 진행 관련 문의는 어떻게 하나요?</div>
+              <div style="font-size: 14.5px; color: #6e6e73;">이벤터스 페이지의 <b style="color: #1d1d1f;">호스트에게 문의하기</b> 또는 <a href="https://discord.gg/Hmn392P7Ks" target="_blank" style="color: #0066cc; text-decoration: none;">Inference Korea Discord</a> 채널로 문의해 주세요.</div>
+            </div>
+          </div>
+
+        </div>
+    </main>
+
+    <script>
+        function setStatus(msg) {
+            document.getElementById('status').textContent = msg;
+        }
+        function copyRich() {
+            const el = document.getElementById('eventus-content');
+            const range = document.createRange();
+            range.selectNodeContents(el);
+            const sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            document.execCommand('copy');
+            sel.removeAllRanges();
+            setStatus('서식 포함 내용이 클립보드에 복사되었습니다. 이벤터스 에디터에 붙여넣으세요.');
+        }
+        async function copyHtml() {
+            const html = document.getElementById('eventus-content').innerHTML.trim();
+            try {
+                await navigator.clipboard.writeText(html);
+                setStatus('HTML 소스가 클립보드에 복사되었습니다.');
+            } catch (e) {
+                setStatus('브라우저 권한으로 복사에 실패했습니다. eventus_detail.html 파일을 직접 열어 복사해 주세요.');
+            }
+        }
+    </script>
+</body>
+</html>
