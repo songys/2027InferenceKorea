@@ -361,6 +361,32 @@ header.subpage .subtitle {
     box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
 }
 
+/* Staff List */
+.staff-row {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line-soft);
+}
+
+.staff-row:first-child {
+    padding-top: 0;
+}
+
+.staff-row:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.staff-bio {
+    font-size: 0.94rem;
+    line-height: 1.7;
+    color: var(--ink-secondary);
+    margin-top: 8px;
+    max-width: 620px;
+}
+
 .session-meta {
     flex: 1;
 }
